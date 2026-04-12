@@ -507,6 +507,8 @@ class FilterDialog {
         query.HasTrailer = null;
         query.Tags = null;
         query.Years = '';
+        query.AudioLanguages = '';
+        query.SubtitleLanguages = '';
     }
 
     show() {
